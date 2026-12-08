@@ -57,7 +57,7 @@ That compound virus consisting of the weakened cultures of Rabies, Consumption D
 	
 wagon wheels for sandy countries with side flanges prevent moving of sand sidewise & sinking & rendering all the power lost by displacement & friction conserved— 
 
-Mowing machines run by ==electro motors trolley wire system=={description="Commercial electric railway systems developed in the late 1880s used an overhead trolley wire system to power passenger trains. Between 1888 and 1891 Edison unsuccessfully sought to develop an alternative system using low-voltage currents carried by the tracks. See <i>TAEB</i> 9 and 10 passim, especially 10:29–30."}—
+Mowing machines run by ==electro motors trolley wire system=={description="Although Edison sought to develop an alternative to the overhead trolley-wire system of electric street railways between 1888 and 1891, he did conduct experiments on trolley wires for the Sprague electric railway system marketed by Edison General Electric. <i>TAEB</i>10: 278, 307 n. 4, 424, 449, 548-49 n. 3"}—
 
 <span style="color:red">*X*</span> Iron by electrolysis—
 
