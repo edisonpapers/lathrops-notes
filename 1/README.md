@@ -52,7 +52,7 @@ neutralization of gravitation by a  <span style="color:red">*X*</span> a molecul
 
 <span style="color:red">*X*</span> Artesian Bore holes. 135,000 feet deep temperature of 400?— Source of power. central pipe.
 
-Dropping Dynamite from Balloons—Warfare. Police ballons to prevent robbery from sailing ballons with grapling & confederates—dangling ropes &
+Dropping ==Dynamite from Balloons=={description="Efforts to develop such a weapon emerged in the mid-1880s. See “The Dynamite Balloon,” Harper’s Weekly v. 29 (1885): 331, 333 and “Dirigible Balloons,” Journal of the Military Service Institution of the United States v.7 (1886): 191"}—Warfare. Police ballons to prevent robbery from sailing ballons with grapling & confederates—dangling ropes &
 
 <span style="color:red">*X To accomplish what?*</span> Disassociation of all the ==Halogen Group=={description=" https://en.wikipedia.org/wiki/Halogen"} & elementary gases ==by incandescent filiments in Vacua=={description="Edison conducted many lamp experiments related to removing chlorine, bromine, and iodine vapors from his vacuum lamps. See “Summer Lamp Experiments and ‘Soak Patent’ Applications” and related documents. <i>TAEB</i> 8: 559-61."} powerful temperature
 
