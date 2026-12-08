@@ -106,7 +106,7 @@ Gold Silver transformed from Lead— Platinum not yet transformable—
 
 Military Signally—
 
-<span style="color:red">*X*</span> ==Ocean teleghy between ships at sea=={description="<i>TAEB</i> 8: 121–23, 129, 131; 9: 649–50. <i>TAEB</i> 8: 121–23, 129, 131; U.S. Patent 465,971"} **OK**
+<span style="color:red">*X*</span> ==Ocean teleghy between ships at sea=={description="See <i>TAEB</i> 8: 121–23, 131; 9: 649–50. U.S. Patent 465,971.<br><br>https://edison.rutgers.edu/images/archive/patents/00465971.PDF"} **OK**
 
 Cyclones were found to be do to the a change in the the Electrical Conditions atmosphere that forrest produces quiet equalization & done away with them. That whole west which were once plains were now thickly— Tree Cultiv by state.
 ##
