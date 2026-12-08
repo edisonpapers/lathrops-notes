@@ -73,7 +73,7 @@ Society of Harmonic Curves
 Currency of a country based on the taxable property of the Country <del>which are covered?</del> ==taxable Values=={description="Edison later proposed a commodity-based currency plan. See David Hammes, <i>Harvesting Gold: Thomas Edison's Experiment to Re-Invent American Money</i> (Silver City, N.M.: Richard Mahler Publications, 2012)."} on more scientific & exact basis— platina only used as small change & of as token character.
 ##
 .ve-media https://edisondigital.rutgers.edu/iiif/2/PA3001/manifest seq="4" right
-==Aluminium=={description="See <i>TAEB</i> 9: 104–9 for Edison’s experiments regarding the production of aluminum and TAEB 10:849 for his discussion of the ways in which aluminum differed from other metals. He also periodically conducted filament and phonograph cylinder experiments involving aluminum as a metal and as a chemical compound. "}=
+==Aluminium=={description="See <i>TAEB</i> 9: 104–9 for Edison’s experiments regarding the production of aluminum and TAEB 10:849 for his discussion of the ways in which aluminum differed from other metals. He also periodically conducted filament and phonograph cylinder experiments involving aluminum as a metal and as a chemical compound."}
 
 <span style="color:red">*X*</span> Rigid Road bed banded driving wheels for elasticity.
 
