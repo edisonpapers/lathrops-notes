@@ -98,7 +98,7 @@ Cannon balls form cannot. Cannon prevent busting by 2nd Chamber outside to make 
 Forts defender solid streams of water on 50,000 lbs of pressure square inch with alternating current capable being thrown horizontally 1000 ft.— humanitarian unconscious— 
 Everything so efficient & deadly war obselete keept up for show—
 
-Panama—canal— work up ship RR biz—
+==Panama—canal=={description="https://en.wikipedia.org/wiki/Panama_Canal "}— work up ship RR biz—
 
 <span style="color:red">*X*</span> Color Music—
 7th Sense—
